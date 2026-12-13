@@ -1,4 +1,4 @@
-name: 手动部署（点我运行）
+name: 110
 on:
   workflow_dispatch:
 permissions:
